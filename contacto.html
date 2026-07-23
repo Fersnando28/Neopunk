@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto // NEO-TOKYO 2077</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+</head>
+<body class="bg-dark text-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top border-bottom border-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-info" href="index.html">
+                <i class="bi bi-cpu-fill me-2"></i>NEO-TOKYO 2077
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container text-center my-5">
+        <h1 class="display-4 fw-bold text-info text-uppercase">
+            <i class="bi bi-envelope-at-fill me-2"></i>Centro de Contacto
+        </h1>
+        <p class="lead text-secondary">Canal directo con nuestro soporte técnico y central de operaciones en Neo-Tokyo.</p>
+        <hr class="w-25 mx-auto border-info border-2 opacity-100">
+    </header>
+
+    <main class="container mb-5">
+        <div class="row g-5">
+            
+            <div class="col-12 col-lg-7">
+                <div class="p-4 bg-black rounded border border-info shadow-lg">
+                    <h2 class="h3 text-info fw-bold mb-3"><i class="bi bi-terminal-fill me-2"></i>Formulario de Contacto</h2>
+
+                    <div class="alert alert-info alert-dismissible fade show bg-dark text-info border-info small" role="alert">
+                        <i class="bi bi-exclamation-triangle-fill me-2"></i><strong>¡Atención!</strong> Usa este formulario para consultas no urgentes.
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+
+                    <form id="contactForm" onsubmit="event.preventDefault();">
+                        <div class="mb-3">
+                            <label for="inputNombre" class="form-label text-light">Nombre Completo</label>
+                            <input type="text" class="form-control bg-dark text-light border-secondary" id="inputNombre" placeholder="ej. Kaelen Vex" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="inputEmail" class="form-label text-light">Correo Electrónico</label>
+                            <input type="email" class="form-control bg-dark text-light border-secondary" id="inputEmail" placeholder="usuario@neotokyo.com" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="selectMotivo" class="form-label text-light">Motivo de la consulta</label>
+                            <select class="form-select bg-dark text-light border-secondary" id="selectMotivo">
+                                <option selected disabled>Selecciona un motivo</option>
+                                <option value="1">Consulta sobre envíos</option>
+                                <option value="2">Soporte técnico de hardware</option>
+                                <option value="3">Garantía y devoluciones</option>
+                                <option value="4">Otros asuntos</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="formFile" class="form-label text-light">Adjuntar documentos (opcional)</label>
+                            <input class="form-control bg-dark text-light border-secondary" type="file" id="formFile">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="customRange" class="form-label text-light">Califica tu experiencia de navegación (1-5)</label>
+                            <input type="range" class="form-range" min="1" max="5" id="customRange">
+                        </div>
+
+                        <div class="mb-4 form-check">
+                            <input type="checkbox" class="form-check-input bg-dark border-secondary" id="checkPrivacidad" required>
+                            <label class="form-check-label text-secondary small" for="checkPrivacidad">
+                                Confirmo que he leído la 
+                                <span class="text-info text-decoration-underline" style="cursor: pointer;" data-bs-toggle="popover" data-bs-trigger="hover focus" title="Política de Datos" data-bs-content="Tus datos están protegidos bajo protocolos de encriptación cuántica de Neo-Tokyo.">
+                                    política de privacidad
+                                </span>.
+                            </label>
+                        </div>
+
+                        <button type="button" class="btn btn-info text-black fw-bold w-100 py-2" data-bs-toggle="modal" data-bs-target="#confirmModal">
+                            <i class="bi bi-send-fill me-2"></i>Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-5">
+                
+                <div class="p-4 bg-black rounded border border-info shadow-lg mb-4">
+                    <h2 class="h3 text-info fw-bold mb-2"><i class="bi bi-clock-history me-2"></i>Horarios de Atención</h2>
+                    <p class="text-secondary small mb-3">Detalle de disponibilidad de nuestro equipo de soporte (Zona Horaria GMT-5).</p>
+
+                    <div class="table-responsive">
+                        <table class="table table-dark table-hover border-secondary align-middle mb-0">
+                            <thead class="table-black text-info border-info">
+                                <tr>
+                                    <th scope="col">#</th>
+                                    <th scope="col">Día</th>
+                                    <th scope="col">Horario</th>
+                                    <th scope="col">Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">1</th>
+                                    <td>Lunes - Viernes</td>
+                                    <td>9:00 - 18:00</td>
+                                    <td><span class="badge bg-success text-dark">Abierto</span></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">2</th>
+                                    <td>Sábado</td>
+                                    <td>9:00 - 13:00</td>
+                                    <td><span class="badge bg-warning text-dark">Medio día</span></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">3</th>
+                                    <td>Domingo</td>
+                                    <td>Cerrado</td>
+                                    <td><span class="badge bg-danger">Cerrado</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="p-4 bg-black rounded border border-info shadow-lg">
+                    <h2 class="h3 text-info fw-bold mb-3"><i class="bi bi-geo-alt-fill me-2"></i>Ubicación</h2>
+                    <div class="ratio ratio-16x9 rounded overflow-hidden border border-secondary">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24257.791866566702!2d-77.0568127153043!3d-12.080901697792527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c9aa6b702e0f%3A0x55c71153c8c3bda4!2sISIL%20-%20San%20Isidro!5e0!3m2!1ses-419!2spe!4v1784788279659!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="confirmModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-black text-light border border-success">
+                <div class="modal-header bg-success text-white border-bottom border-success">
+                    <h5 class="modal-title fw-bold" id="confirmModalLabel">
+                        <i class="bi bi-check-circle-fill me-2"></i>¡Éxito!
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 text-center">
+                    <div class="display-1 text-success mb-3">
+                        <i class="bi bi-check-circle-fill"></i>
+                    </div>
+                    <p class="fs-5 mb-1">Tu mensaje ha sido recibido.</p>
+                    <p class="text-secondary small mb-0">Te responderemos a la brevedad. (Esto es solo una simulación).</p>
+                </div>
+                <div class="modal-footer border-top border-secondary justify-content-center">
+                    <button type="button" class="btn btn-success fw-bold px-4" data-bs-dismiss="modal">Aceptar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-black text-light py-4 border-top border-primary mt-5">
+        <div class="container text-center text-md-between d-flex flex-column flex-md-row align-items-center justify-content-between">
+            <p class="mb-2 mb-md-0 opacity-75">Evaluación Integral Isil © 2026-I — NEO-TOKYO</p>
+            <div>
+                <a href="https://www.instagram.com/" class="text-info me-3"><i class="bi bi-instagram fs-4"></i></a>
+                <a href="https://www.youtube.com/" class="text-info me-3"><i class="bi bi-youtube fs-4"></i></a>
+                <a href="https://www.tiktok.com/" class="text-info"><i class="bi bi-tiktok fs-4"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS para inicializar Popovers y Tooltips -->
+    <script>
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    </script>
+</body>
+</html>
